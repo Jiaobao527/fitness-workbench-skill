@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "fitness-workbench",
+  "version": "1.0.0",
+  "description": "A fat-loss fitness workbench that syncs Mi Fitness health data (band/scale) into a dashboard with 4 cloud tables to track body, workout, diet and habits, with daily calorie and protein gap estimation.",
+  "author": {
+    "name": "焦宝"
+  },
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "减脂健身工作台",
+          "en": "Fitness Workbench"
+        },
+        "description": {
+          "zh": "接入小米智能健康数据（手环/体脂秤）的减脂健身工作台：自动同步睡眠、体重、步数，配合 4 张云表记录身体、训练、饮食、习惯，按日估算营养与热量缺口并给建议。",
+          "en": "Fat-loss fitness workbench that syncs Mi Fitness health data (band/scale): auto-imports sleep, weight and steps into 4 cloud tables tracking body, workout, diet and habits, with daily calorie and protein gap estimation."
+        }
+      },
+      "connectors": [
+        {
+          "id": "fitness-workbench.mi-fitness",
+          "name": "mi-fitness",
+          "displayName": {
+            "zh": "小米健康",
+            "en": "Mi Fitness"
+          },
+          "description": {
+            "zh": "读取小米手环/体脂秤健康数据（睡眠、体重、步数、心率、身体测量）",
+            "en": "Read Mi Fitness health data (sleep, weight, steps, heart rate, body measurements)"
+          },
+          "provider": "mi-fitness"
+        }
+      ]
+    }
+  }
+}
