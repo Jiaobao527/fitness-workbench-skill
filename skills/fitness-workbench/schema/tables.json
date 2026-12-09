@@ -1,0 +1,78 @@
+{
+  "description": "减脂健身工作台需要 4 张云表。字段名（中文）必须与页面 JS 完全一致，否则页面拉取/推送会静默失败。字段类型是硬约束：text 字段写 {text:...}，number 写 {number:...}，date 写 {date:...}，写错类型会静默写入空值。",
+  "tables": [
+    {
+      "key": "body",
+      "placeholder": "__FIT_DB_BODY__",
+      "schema": {
+        "title": "身体记录",
+        "properties": [
+          { "name": "日期", "config": { "text": "" } },
+          { "name": "时间", "config": { "text": "" } },
+          { "name": "体重", "config": { "number": 0 } },
+          { "name": "体脂率", "config": { "text": "" } },
+          { "name": "腰围", "config": { "number": 0 } },
+          { "name": "臀围", "config": { "text": "" } },
+          { "name": "胸围", "config": { "text": "" } },
+          { "name": "腿围", "config": { "text": "" } },
+          { "name": "测量条件", "config": { "text": "" } },
+          { "name": "备注", "config": { "text": "" } }
+        ]
+      }
+    },
+    {
+      "key": "workout",
+      "placeholder": "__FIT_DB_WORKOUT__",
+      "schema": {
+        "title": "训练计划",
+        "properties": [
+          { "name": "日期", "config": { "text": "" } },
+          { "name": "运动项目", "config": { "text": "" } },
+          { "name": "是否完成", "config": { "text": "" } },
+          { "name": "时长分钟", "config": { "number": 0 } },
+          { "name": "备注", "config": { "text": "" } }
+        ]
+      }
+    },
+    {
+      "key": "meal",
+      "placeholder": "__FIT_DB_MEAL__",
+      "schema": {
+        "title": "饮食记录",
+        "properties": [
+          { "name": "日期", "config": { "date": "2026-01-01T00:00:00Z" } },
+          { "name": "餐段", "config": { "text": "" } },
+          { "name": "食物名", "config": { "text": "" } },
+          { "name": "克数", "config": { "number": 0 } },
+          { "name": "热量kcal", "config": { "number": 0 } },
+          { "name": "蛋白质g", "config": { "number": 0 } },
+          { "name": "碳水g", "config": { "number": 0 } },
+          { "name": "脂肪g", "config": { "number": 0 } },
+          { "name": "备注", "config": { "text": "" } }
+        ]
+      }
+    },
+    {
+      "key": "habit",
+      "placeholder": "__FIT_DB_HABIT__",
+      "schema": {
+        "title": "习惯打卡",
+        "properties": [
+          { "name": "日期", "config": { "date": "2026-01-01T00:00:00Z" } },
+          { "name": "步数", "config": { "number": 0 } },
+          { "name": "饮水", "config": { "number": 0 } },
+          { "name": "睡眠时长", "config": { "number": 0 } },
+          { "name": "深睡", "config": { "number": 0 } },
+          { "name": "浅睡", "config": { "number": 0 } },
+          { "name": "睡眠评分", "config": { "number": 0 } },
+          { "name": "精力", "config": { "number": 0 } },
+          { "name": "压力", "config": { "number": 0 } },
+          { "name": "酸痛", "config": { "number": 0 } },
+          { "name": "入睡时间", "config": { "text": "" } },
+          { "name": "起床时间", "config": { "text": "" } },
+          { "name": "备注", "config": { "text": "" } }
+        ]
+      }
+    }
+  ]
+}
