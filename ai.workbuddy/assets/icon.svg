@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#16A34A"/>
+  <!-- 心率监测线：代表手环/健康数据接入 -->
+  <path d="M10 42 h9 l4.5 -8 l7 13 l7 -13 l4.5 8 h12" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 减脂下降趋势 + 箭头 -->
+  <path d="M17 12 L27 20 L35 16 L46 27" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41 19 L46 28 L53 21" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
