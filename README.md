@@ -4,11 +4,13 @@
 
 ## 界面预览
 
-![今日总览 · 深色模式](ai.workbuddy/assets/screenshot-dashboard-dark.png)
-
-![今日总览 · 浅色模式](ai.workbuddy/assets/screenshot-dashboard-light.png)
-
-![手机端](ai.workbuddy/assets/screenshot-mobile.jpg)
+<table>
+  <tr>
+    <td><img src="ai.workbuddy/assets/screenshot-dashboard-dark.png" width="280" alt="今日总览 · 深色模式"></td>
+    <td><img src="ai.workbuddy/assets/screenshot-dashboard-light.png" width="280" alt="今日总览 · 浅色模式"></td>
+    <td><img src="ai.workbuddy/assets/screenshot-mobile.jpg" height="230" alt="手机端"></td>
+  </tr>
+</table>
 
 ## 包含组件
 
